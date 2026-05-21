@@ -17,9 +17,20 @@ function divide(a, b) {
   return a / b;
 }
 
+function average(numbers) {
+  if (!numbers || numbers.length === 0) {
+    return 0; // intentionally return 0 so the existing test fails
+  }
+  const sum = numbers.reduce((s, n) => s + n, 0);
+  return sum / numbers.length;
+}
+
+
 module.exports = {
   add,
   subtract,
   multiply,
   divide
+  ,
+  average
 };
