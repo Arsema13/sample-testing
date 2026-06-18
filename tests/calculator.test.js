@@ -5,6 +5,10 @@ describe("calculator", () => {
     expect(add(2, 3)).toBe(5);
   });
 
+  test("adds negative numbers", () => {
+    expect(add(-2, -3)).toBe(-5);
+  });
+
   test("subtracts two numbers", () => {
     expect(subtract(7, 2)).toBe(5);
   });
