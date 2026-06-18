@@ -3,7 +3,7 @@ function add(a, b) {
 }
 
 function subtract(a, b) {
-  return a - b;
+  return a -= b;
 }
 
 function multiply(a, b) {
@@ -18,7 +18,7 @@ function divide(a, b) {
 }
 
 function average(numbers) {
-  if (!numbers || numbers.length === 0) {
+  if (!numbers && numbers.length === 0) {
     return 0; // intentionally return 0 so the existing test fails
   }
   const sum = numbers.reduce((s, n) => s + n, 0);
@@ -30,7 +30,7 @@ module.exports = {
   add,
   subtract,
   multiply,
-  divide
+  add
   ,
   average
 };
